@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunsprout Lab | Inventory</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="lab-grid">
+    <div class="cursor"><span class="lens"></span></div>
+
+    <header class="header">
+      <div class="container nav">
+        <a class="logo" href="index.html">
+          <span class="logo-dot"><span></span></span>
+          Sunsprout Lab
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">Reactor</a>
+          <a href="innovation.html">Innovation</a>
+          <a href="products.html">Inventory</a>
+          <a href="lab-logs.html">Lab Logs</a>
+          <a href="about.html">About</a>
+        </nav>
+        <button class="toggle" data-toggle>
+          <span></span>
+          <span>Clean Lab</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero" data-tint="#FFD700" data-tint-secondary="#4CAF50">
+        <div>
+          <p class="label">Inventory</p>
+          <h1>SKU Spotlight</h1>
+          <p class="muted">The Lab's hero product, sealed for a loud, smoky crunch.</p>
+          <div class="grid-2" style="margin-top:24px;">
+            <div class="glass card">
+              <img src="sku.svg" alt="BBQ Roasted Almonds" style="width:100%; border-radius:12px;" />
+              <p class="label" style="margin-top:12px;">Flavor Fiesta</p>
+              <p class="muted">Smoky, bold, irresistible crunch.</p>
+            </div>
+            <div class="glass card">
+              <p class="label">Confidential Spec Sheet</p>
+              <h3>BBQ Roasted Almonds</h3>
+              <div style="margin-top:16px; display:grid; gap:12px; font-size:14px;">
+                <div style="display:flex; justify-content:space-between; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:8px;">
+                  <span>Crunch Level</span>
+                  <span style="font-family:'Space Mono', monospace;">9.8 / 10</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:8px;">
+                  <span>Smokiness</span>
+                  <span style="font-family:'Space Mono', monospace;">85%</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:8px;">
+                  <span>Batch Protocol</span>
+                  <span style="font-family:'Space Mono', monospace;">Precision Roast</span>
+                </div>
+              </div>
+              <p class="label" style="margin-top:18px;">Launching Soon</p>
+              <p class="muted">Countdown timer can be wired with JS if needed.</p>
+            </div>
+          </div>
+        </div>
+        <div class="glass card">
+          <p class="label">Batch Archive</p>
+          <div class="muted" style="margin-top:12px;">
+            <div style="display:flex; justify-content:space-between; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:8px;">
+              <span>Flavor</span>
+              <span style="font-family:'Space Mono', monospace;">BBQ Roasted Almonds</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:8px;">
+              <span>Oil Profile</span>
+              <span style="font-family:'Space Mono', monospace;">Low-Oil Precision Roast</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:8px;">
+              <span>Distribution</span>
+              <span style="font-family:'Space Mono', monospace;">Launch Wave 01</span>
+            </div>
+            <div style="display:flex; justify-content:space-between;">
+              <span>R&D Status</span>
+              <span style="font-family:'Space Mono', monospace;">Challenge Ready</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="label">Sunsprout Lab</p>
+          <p class="muted">Precision roasting meets chaotic flavor. The Lab is our sandbox for bold, unexpected snacks.</p>
+        </div>
+        <div>
+          <p class="label">Contact</p>
+          <p>labsunsprout@gmail.com</p>
+          <p>8127893782 / 9161242224</p>
+        </div>
+        <div>
+          <p class="label">Headquarters</p>
+          <p>008, T-2, Omaxe Sanskriti, Lucknow, UP</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

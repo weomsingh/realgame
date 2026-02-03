@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunsprout Lab | Innovation</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="lab-grid">
+    <div class="cursor"><span class="lens"></span></div>
+
+    <header class="header">
+      <div class="container nav">
+        <a class="logo" href="index.html">
+          <span class="logo-dot"><span></span></span>
+          Sunsprout Lab
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">Reactor</a>
+          <a href="innovation.html">Innovation</a>
+          <a href="products.html">Inventory</a>
+          <a href="lab-logs.html">Lab Logs</a>
+          <a href="about.html">About</a>
+        </nav>
+        <button class="toggle" data-toggle>
+          <span></span>
+          <span>Clean Lab</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero" data-tint="#39FF14" data-tint-secondary="#FF4D4D">
+        <div>
+          <p class="label">Test Chamber</p>
+          <h1>The Journey of the Sprout</h1>
+          <p class="muted">Innovation is a protocol here. Each step is logged, measured, and tuned until the crunch feels like a mic drop.</p>
+          <div class="glass card" style="margin-top:24px;">
+            <p class="label">Science of the Crunch</p>
+            <p class="muted">Play the ASMR crack and watch the decibel spike.</p>
+            <div style="display:flex; gap:14px; align-items:center; margin-top:14px;">
+              <button class="button-ghost" onclick="alert('Add crunch.mp3 if you want audio.')">Play Crack</button>
+              <div style="display:flex; gap:4px; flex:1; align-items:flex-end;">
+                <span style="height:16px; flex:1; background:var(--hover-accent);"></span>
+                <span style="height:22px; flex:1; background:var(--hover-accent);"></span>
+                <span style="height:28px; flex:1; background:var(--hover-accent);"></span>
+                <span style="height:34px; flex:1; background:var(--hover-accent);"></span>
+                <span style="height:40px; flex:1; background:var(--hover-accent);"></span>
+              </div>
+            </div>
+            <p class="muted-strong" style="margin-top:10px; font-size:12px;">Optional: add crunch.mp3 in the root to enable audio.</p>
+          </div>
+        </div>
+        <div class="glass card">
+          <p class="label">Precision Notes</p>
+          <ul class="muted" style="line-height:1.7;">
+            <li>Roast curve tuned for high surface caramelization.</li>
+            <li>Airflow calibrated to disperse seasoning in 2.2 seconds.</li>
+            <li>Crunch decibel rating is recorded and archived.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" data-tint="#FFD700" data-tint-secondary="#4CAF50">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <h2>Horizontal Lab Scroll</h2>
+          <p class="label">Journey Timeline</p>
+        </div>
+        <div style="display:flex; gap:16px; overflow-x:auto; padding:16px 0;">
+          <div class="glass card" style="min-width:220px;">
+            <p class="label">Seed Scan</p>
+            <p class="muted">Raw almonds are scanned for density and oil balance.</p>
+          </div>
+          <div class="glass card" style="min-width:220px;">
+            <p class="label">Heat Sync</p>
+            <p class="muted">Precision roasting keeps the crunch loud and consistent.</p>
+          </div>
+          <div class="glass card" style="min-width:220px;">
+            <p class="label">Spice Burst</p>
+            <p class="muted">BBQ dust is blasted with airflow to lock in smokiness.</p>
+          </div>
+          <div class="glass card" style="min-width:220px;">
+            <p class="label">Shock Cool</p>
+            <p class="muted">Rapid cooling seals flavor and keeps the bite snappy.</p>
+          </div>
+          <div class="glass card" style="min-width:220px;">
+            <p class="label">Challenge Pack</p>
+            <p class="muted">Every batch is stamped for lab experiments and social drops.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="label">Sunsprout Lab</p>
+          <p class="muted">Precision roasting meets chaotic flavor. The Lab is our sandbox for bold, unexpected snacks.</p>
+        </div>
+        <div>
+          <p class="label">Contact</p>
+          <p>labsunsprout@gmail.com</p>
+          <p>8127893782 / 9161242224</p>
+        </div>
+        <div>
+          <p class="label">Headquarters</p>
+          <p>008, T-2, Omaxe Sanskriti, Lucknow, UP</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
